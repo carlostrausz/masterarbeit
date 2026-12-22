@@ -1,0 +1,59 @@
+{
+ "platzhalter": false,
+ "_hinweis": "Aus den Ergebnisdateien der Event Study (Lauf 1) per analysis/scripts/wissensbasis_bauen.py gefuellt, kein Wert von Hand; Regel M1 fuer vorzeichen. Effektangaben (mittel_car, sd_car, p_wert, vorzeichen) nur bei evidenzstatus nachweisbar.",
+ "_quelle": {
+  "ergebnisse": "analysis/results/auswertung_lauf_1",
+  "sha256": {
+   "ergebnis_nachweis_klassen.csv": "24abe99ee6ea77bd6947152ac9605207e5f660819c52cf5ccecb976f94a1f2c8",
+   "ergebnis_tests.csv": "c81274cd437bc1ba28edb93354c5e832ab04c661b8a228482d50b4dbec6040be",
+   "ergebnis_je_ereignis.csv": "23e40d8992699e334e0ff8d5c213c8ca18b6502cc8ab9963c7bd6af71c1c9361",
+   "auswertung_laufprotokoll.json": "4c474795d9639af0232d0c06e05fa650ccbd30a3502047d90597a472e23e9fe5"
+  }
+ },
+ "gemeinsam": {
+  "index": "Brent-Futures",
+  "zeitraum": "2016-12-12 bis 2025-12-01 (t0 der Ereignisse der Hauptanalyse)",
+  "stand": "2026-11-24"
+ },
+ "eintraege": {
+  "Erhöhung": {
+   "n_ereignisse": 28,
+   "n_test_marktmodell": 28,
+   "n_test_mittelwertmodell": 28,
+   "mittel_car": null,
+   "sd_car": null,
+   "vorzeichen": null,
+   "p_wert": null,
+   "vorzeichen_mittelwertmodell": "-",
+   "p_wert_mittelwertmodell": 0.874270377590496,
+   "evidenzstatus": "nicht nachweisbar",
+   "grund": "kein Nachweis in beiden Modellen"
+  },
+  "Senkung": {
+   "n_ereignisse": 8,
+   "n_test_marktmodell": 8,
+   "n_test_mittelwertmodell": 8,
+   "mittel_car": null,
+   "sd_car": null,
+   "vorzeichen": null,
+   "p_wert": null,
+   "vorzeichen_mittelwertmodell": "+",
+   "p_wert_mittelwertmodell": 0.07213988581446965,
+   "evidenzstatus": "unzureichende Datenlage",
+   "grund": "Mindestzahl verfehlt (n = 8)"
+  },
+  "Beibehaltung": {
+   "n_ereignisse": 9,
+   "n_test_marktmodell": 9,
+   "n_test_mittelwertmodell": 9,
+   "mittel_car": null,
+   "sd_car": null,
+   "vorzeichen": null,
+   "p_wert": null,
+   "vorzeichen_mittelwertmodell": "-",
+   "p_wert_mittelwertmodell": 0.07657754902534045,
+   "evidenzstatus": "unzureichende Datenlage",
+   "grund": "Mindestzahl verfehlt (n = 9)"
+  }
+ }
+}

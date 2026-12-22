@@ -1,0 +1,7 @@
+{
+  "_hinweis": "Aufrufparameter nach decisions.md (P12, E22, Eintrag GD-S8 Punkt 3, Z. 11793-11796): Modellbezeichner, deaktiviertes thinking, max_tokens, System-Prompt. KEINE Sampling-Parameter (temperature, top_p, top_k).",
+  "platzhalter": false,
+  "modell": "claude-sonnet-5",
+  "thinking": "disabled",
+  "max_tokens": 32
+}

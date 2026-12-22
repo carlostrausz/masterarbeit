@@ -1,0 +1,78 @@
+{
+ "platzhalter": true,
+ "_hinweis": "Beispieltexte nicht im Repository (Artikeltexte); Prüfsumme der Originaldatei bc88c8de9e5459d730e12be7414ceaca1abf288f28a767a34d43c79c9edd409c",
+ "beispiele": [
+  {
+   "klasse": "Erhöhung",
+   "quelle": "a1915d8ec2dd01f4000a13ce2559dd6e8aca2b0c268ea8b7608a26cad8ad9ba2",
+   "text_sha256": "e43242ac3d7a231585953c925dbb8056c9ee19a9ecfbaf643292a3a054c4d954",
+   "platzhalter": true
+  },
+  {
+   "klasse": "nicht entscheidungsrelevant",
+   "quelle": "6e8ac65ee94f31acb6da5496bcb7a9a3995fbce6b2f42d58376c943bb7bd3d0b",
+   "text_sha256": "9c9362918f5c46720d4ea2f0541ba69d0b793541a81d5203a5503738c4870ce0",
+   "platzhalter": true
+  },
+  {
+   "klasse": "nicht entscheidungsrelevant",
+   "quelle": "8c88f5c0d0ec9a154b39886fdf4713dafc6840fe7dd35bf665d4ae8ba0390fa3",
+   "text_sha256": "b5ad45b14329fc4d22c0894cd5d268ba9725729da22c7d8dec8d72784ef740f4",
+   "platzhalter": true
+  },
+  {
+   "klasse": "Erhöhung",
+   "quelle": "4e85ca47b63e9aabbf6f405a0d802194dd24da7727f43002d9367e038d30017d",
+   "text_sha256": "768fc5a47c744b6dca754e87a261ddb39ad093566aa5d03dbd8259ebbc403210",
+   "platzhalter": true
+  },
+  {
+   "klasse": "Senkung",
+   "quelle": "3330691c284777f4dedb18807fccd84d821068a1a4cbce294d907ae5584db633",
+   "text_sha256": "3e9a13ed7a8683b546eb5950082269629e63869195e78b968c65e3831bcfba1f",
+   "platzhalter": true
+  },
+  {
+   "klasse": "Erhöhung",
+   "quelle": "aa825a38a9a0285db91c14b7cf59d74dda383ede608203106b286b3fb686f71d",
+   "text_sha256": "6ca092dc9c8a8342385b808b52a52945fe1b2f744afa8c4680d5607b62f0042c",
+   "platzhalter": true
+  },
+  {
+   "klasse": "nicht entscheidungsrelevant",
+   "quelle": "2955ba9cfe813ce93404fc82a21ad5841b4847f290dd338a507e5cab801e5eab",
+   "text_sha256": "aae109678d3e76678105cb719b99a6f0ad3515b8acfcbb0bf80979e2c10aa81d",
+   "platzhalter": true
+  },
+  {
+   "klasse": "Senkung",
+   "quelle": "a7a4666cc36d04707348f12ea1ad4ee74a8b161a47fff1d6f81430381d7ab328",
+   "text_sha256": "36244042509640a4c99308774f6f71ec9e1ba332c84629db77a7d82fe1cdb21b",
+   "platzhalter": true
+  },
+  {
+   "klasse": "Beibehaltung",
+   "quelle": "34cf57eebf474690d5b836309accc99a6bf4a22180b4b5d9424278f049600b9f",
+   "text_sha256": "31d01fe163f24e93617e66a53fa29d289fd725eec63adc1dc77ba33a4248f31a",
+   "platzhalter": true
+  },
+  {
+   "klasse": "Beibehaltung",
+   "quelle": "609ddf4f78bb258da6dd261fd1b2af17fa646ce1b8741bf1b1f0cd4322f63352",
+   "text_sha256": "1ae14dbc558cd2eb46c8be42de3aa3d87b4580a962cd6325b5e941a2065ec503",
+   "platzhalter": true
+  },
+  {
+   "klasse": "Senkung",
+   "quelle": "b5b68d6bd171c3a8a1b31e35a9d76d32e07789829ac3ef79d74c1dfa1cb40564",
+   "text_sha256": "25e30d4cc6e2b6414cfb60471ae5d74c0f78eca481871e25ce3821d27ad4d7ca",
+   "platzhalter": true
+  },
+  {
+   "klasse": "Beibehaltung",
+   "quelle": "8e89d0f39082e26284466a78ff13b1e9fe0a31dd49719b267078429bbc779ef3",
+   "text_sha256": "70085362360158e8e78cf300861a006b3137b9373a238887c6bab87092b1cdf2",
+   "platzhalter": true
+  }
+ ]
+}
